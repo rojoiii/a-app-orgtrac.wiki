@@ -9,14 +9,12 @@ There are several online tools needed to use OrgTrac and Ultimately allow you to
 ***
 GitHub is a product used primarily for managing project with source code and maintaining a file history for these projects using a version control system (VCS) called git. GitHub has many more features than this including this wiki that you are reading. For the purposes of OrgTrac and your organization we make use of GitHub for hosting this wiki and for storing the project files.
 
-...
 In order to setup an account for GitHub Desktop simply go [here](https://github.com/join) and follow the directions to create an account.
 
 ### Developer Account
 ***
 Google Play Store - Developer Account is...
 
-...
 In order to setup an account for Google Play Store - Developer Account you will first need to create a Google account if you don't already have one, you can go [here](https://accounts.google.com/signup) to do so. Once that is done simply sign into the Google Account and go [here](https://play.google.com/apps/publish/signup/) and follow the directions to create a developer account.
 
 ### Contentful
