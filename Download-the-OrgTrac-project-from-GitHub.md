@@ -21,3 +21,5 @@ Follow the prompts within the application until you are presented with the **Rep
 ![Repository Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-repositories-screen.png)
 
 Once you choose the _Clone a Repository_ option you will be able to choose the repository you forked into your account as seen in the **Clone a Repository** screen. Choose the _Local Path_ where you wish to download the project to and click _Clone_.
+
+![Clone Repository](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-clone-a-repository-screen.png)
