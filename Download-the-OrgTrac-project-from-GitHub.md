@@ -7,19 +7,19 @@ We will want our own version of the OrgTrac repository that we can download and 
 
 Simply choose the _fork_ option at the upper right of any page while on the GitHub project, including at the top of this page. You may be prompted to select where to fork the project to if you have multiple GitHub accounts, if this occurs, be sure to choose the account we created.
 
-![fork project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-fork-sample.png)
+![fork project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-fork-sample.png)
 
 ### Launch GitHub Desktop and Download Repository
 ***
 
 When you first open GitHub Desktop you will be presented with the **Welcome** screen. We will choose the _Sign into GitHub.com_ option and use the GitHub account we created.
 
-![Welcome Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-welcome-screen.png)
+![Welcome Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-welcome-screen.png)
 
 Follow the prompts within the application until you are presented with the **Repositories** screen. Here we will choose the _Clone a Repository_ option.
 
-![Repository Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-repositories-screen.png)
+![Repository Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-repositories-screen.png)
 
 Once you choose the _Clone a Repository_ option you will be able to choose the repository you forked into your account as seen in the **Clone a Repository** screen. Choose the _Local Path_ where you wish to download the project to and click _Clone_, this will download the entire project to the _Local Path_ you chose.
 
-![Clone Repository](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-clone-a-repository-screen.png)
+![Clone Repository](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-clone-a-repository-screen.png)
