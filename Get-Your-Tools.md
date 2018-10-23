@@ -1,4 +1,4 @@
-The main tools needed to use OrgTrac and Ultimately allow you to create your an application for your own organization are:
+The tools needed to use OrgTrac and Ultimately allow you to create your an application for your own organization are:
 * Github Desktop
 * Android studio.
 
