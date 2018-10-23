@@ -2,9 +2,7 @@
 
 There are several online tools needed to use OrgTrac and Ultimately allow you to create your an application for your own organization are, you will need to create an account with each of these online tools:
 * GitHub
-
 * Google Play Store - Developer Account
-
 * Contentful
 
 ### GitHub
