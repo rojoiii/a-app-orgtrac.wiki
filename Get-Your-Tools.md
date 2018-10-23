@@ -7,6 +7,8 @@ GitHub Desktop is an application that allows you to use GitHub through a user fr
 
 In order to install GitHub Desktop simply go [here](https://help.github.com/desktop/guides/getting-started-with-github-desktop/installing-github-desktop/) and follow the directions to install the application.
 
+If you are using MacOS I advise you to drag the "GitHub Desktop" application file you unzipped into your Applications folder and launch it from there.
+
 ***
 Android Studio is the de-facto Integrated Developer Environment (IDE) used for developing Android Applications. Within it you'll be able to edit files, generate signature certificates, run the application on an emulator, and build the binary for distribution on the Google Play Store. Since it is an IDE it has many more uses but these are the ones most important to using OrgTrac.
 
