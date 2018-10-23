@@ -28,7 +28,25 @@ In order to import the models and data into our project we will need to create a
 
 ![launch A P I keys](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-6.png)
 
-TBD
+Once on the **APIs** screen we'll select the _Content management tokens_ tab and click the _Generate personal token_ button.
+
+![generate personal token](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-7.png)
+
+You will be shown the **Generate Personal Access Token_** dialog. We will enter the _Token name "temp" and then click _Generate_. We are naming the token "temp" since we will delete the token once done importing the data from the OrgTrac space.
+
+![generate temp token](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-8.png)
+
+The next screen will give you the opportunity to copy the token to your clip-board, make sure to hit the copy button and save this token somewhere so you can access it later, then click _Done_. Once you close this dialog you will not be able to copy the token again. If you lose the token don't worry, you can always follow the same steps to create another one.
+
+![copy temp token](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-9.png)
+
+In order to import the models and data into our project we will also need the space id that we will use in conjunction with our API token to migrate the data. We need to navigate to the **General settings** screen within Contentful, we do this by selecting _General settings_ under the _Settings_ menu.
+
+![copy temp token](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-10.png)
+
+On the **General Settings** screen you will find the _Space ID_, save this with the API token for use in the next steps.
+
+![copy temp token](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-11.png)
 
 ### Creating and Updating our own data
 ***
