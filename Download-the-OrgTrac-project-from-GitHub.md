@@ -3,7 +3,7 @@ We will need to download the OrgTrac project from GitHub using your GitHub accou
 ### Fork the OrgTrac Project
 ***
 
-We will want our own version of the OrgTrac repository that we can download and update. The way to accomplish this is by creating what is called a _fork_ of the repository. This effectively gives us a full copy of the OrgTrac GitHub project that we own and can freely update without effecting the original OrgTrac GitHub project. We will do this because once we make changes to OrgTrac for our own organization we will want to be able to save those changes so we don't have to repeat them in the future.
+We will want our own version of the OrgTrac repository that we can download and update. The way to accomplish this is by creating what is called a _fork_ of the repository. This effectively gives us a full copy of the OrgTrac GitHub project that we own and can freely update without effecting the original OrgTrac GitHub project. We will do this because once we make changes to OrgTrac for our own organization we will want to be able to save those changes so we don't have to repeat them in the future. Simply choose the _fork_ option at the upper right of any page while on the GitHub project, including at the top of this page.
 
 ### Launch GitHub Desktop
 ***
