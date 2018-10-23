@@ -10,4 +10,4 @@ Simply choose the _fork_ option at the upper right of any page while on the GitH
 ### Launch GitHub Desktop
 ***
 
-When you first open GitHub Desktop you will be presented with the **Welcome** screen. We will choose the _Sign into GitHub.com_ option and use the GitHub account we created. Follow the prompts within the application until you are presented with the **Repositories** screen. Here we will choose the _Clone a Repository_ options.
+When you first open GitHub Desktop you will be presented with the **Welcome** screen. We will choose the _Sign into GitHub.com_ option and use the GitHub account we created. Follow the prompts within the application until you are presented with the **Repositories** screen. Here we will choose the _Clone a Repository_ option, once you do this you will be able to choose the repository you forked into your account as seen in the **Clone a Repository** screen. Choose the _Local Path_ where you wish to download the project to and click _Clone_.
