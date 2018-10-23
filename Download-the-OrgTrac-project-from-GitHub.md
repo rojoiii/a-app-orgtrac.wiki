@@ -9,7 +9,7 @@ Simply choose the _fork_ option at the upper right of any page while on the GitH
 
 ![fork project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/Download-the-OrgTrac-project-from-GitHub-fork-sample.png)
 
-### Launch GitHub Desktop
+### Launch GitHub Desktop and Download Repository
 ***
 
 When you first open GitHub Desktop you will be presented with the **Welcome** screen. We will choose the _Sign into GitHub.com_ option and use the GitHub account we created.
