@@ -48,7 +48,7 @@ On the **General Settings** screen you will find the _Space ID_, save this with 
 
 ![copy temp token](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-working-with-11.png)
 
-The last step to import OrgTrac into your project includes installing [node.js](https://nodejs.org/en/download/), [npm](https://www.npmjs.com/get-npm), and [Contentful Publication](https://www.contentful.com/blog/2015/02/11/how-to-sync-spaces-in-contentful/). You do not need to use these tools beyond installing them, we will simply use the _importer.jar_ application to import OrgTrac's data into your organizations project. You can find _importer.jar_ in the project directory you downloaded OrgTrac to in with GitHub Desktop. Simply enter you _Space ID_ and _API Token_ you saved earlier, select _Models & Data_, and click _import_.
+The last step to import OrgTrac into your project includes installing [node.js](https://nodejs.org/en/download/), [npm](https://www.npmjs.com/get-npm), and [Importing and Exporting Content](https://www.contentful.com/developers/docs/tutorials/general/import-and-export/). You do not need to use these tools beyond installing them, we will simply use the _importer.jar_ application to import OrgTrac's data into your organizations project. You can find _importer.jar_ in the project directory you downloaded OrgTrac to in with GitHub Desktop. Simply enter you _Space ID_ and _API Token_ you saved earlier, select _Models & Data_, and click _import_.
 
 ### Creating and Updating our own data
 ***
