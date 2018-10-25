@@ -12,12 +12,17 @@ Before we get started we will first need to open Android Studio and configure it
 
 # TBD
 
-### Required Changes for Our Organization
+### Make Required Changes for Our Organization
 ***
 
 # TBD
 
-### Optional Changes for Our Organization
+### Make Optional Changes for Our Organization
+***
+
+# TBD
+
+### Run Your Organization's Application in Android Studio!!
 ***
 
 # TBD
