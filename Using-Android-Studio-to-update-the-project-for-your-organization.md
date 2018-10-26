@@ -4,6 +4,9 @@ Before we get started we will first need to open Android Studio and configure it
 
 ### Open OrgTrac in Android Studio
 ***
+We will start with opening Android Studio and configuring it to work properly with our project. Launch Android Studio from the location it was installed in. You will be prompted to complete installation. Simply choose the option that applies to you, likely _Do not import settings_ and click _OK_.
+
+![Import Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_01.png)
 
 # TBD
 
