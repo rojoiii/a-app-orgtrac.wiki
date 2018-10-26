@@ -62,7 +62,27 @@ This will launch the **Select Deployment Target** dialog. This is where we will 
 
 On the **Select Hardware** screen we will choose the emulator configuration we want to use. Since I am a fan of Google and the Phones they produce we will create an emulator for a Google Pixel 2 XL phone then click _Next_.
 
-![Select Deployment Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_18.png)
+![Select Hardware Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_18.png)
+
+On the **System Image** screen we will need to select the _Pie_ option to download the system image allowing us to launch the emulator.
+
+![Select Hardware Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_19.png)
+
+This will start another **License Agreement** screen, we'll select the license, _Accept_, then _Next_ to accept the agreement and continue.
+
+![License Agreement](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_20.png)
+
+Once the **Component Installer** completes you'll be able to click _Finish_ to continue and go back to the **System Image** screen.
+
+![Component Installation](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_21.png)
+
+Now that we are back on the **System Image** screen with the _Pie_ image selected we will be able to select _Next_ and continue setting up the emulator.
+
+![Component Installation](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_22.png)
+
+The last part of setting up the emulator is on the **Android Virtual Device (AVD)** screen. The default settings on this screen are fine so just click _Finish_.
+
+![Component Installation](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_23.png)
 
 ### Make Required Changes for Our Organization
 ***
