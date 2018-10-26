@@ -56,6 +56,14 @@ Now that we have Android Studio completely setup we'll be able to launch the Org
 
 ![Android Studio](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_12a.png)
 
+This will launch the **Select Deployment Target** dialog. This is where we will be able to choose an Emulator to run the application on. But first we will need to configure an Emulator to use. In order to start the process of creating an emulator click _Create New Virtual Device_.
+
+![Select Deployment Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_17.png)
+
+On the **Select Hardware** screen we will choose the emulator configuration we want to use. Since I am a fan of Google and the Phones they produce we will create an emulator for a Google Pixel 2 XL phone then click _Next_.
+
+![Select Deployment Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_18.png)
+
 ### Make Required Changes for Our Organization
 ***
 
