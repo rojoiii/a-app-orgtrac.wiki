@@ -26,7 +26,7 @@ On the **Verify Settings** screen simply click _Finish_, it should look similar 
 
 ![Wizard Verify Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_05.png)
 
-Clicking _Finish_ will begin to download all the libraries and components needed by Android Studio. When the process begins you'll see the **Downloading Components** screen, once this process finishes you will simply click _Finish_ to continue.
+Clicking _Finish_ on the **Verify Settings** will begin to download all the libraries and components needed by Android Studio. When the process begins you'll see the **Downloading Components** screen, once this process finishes you will simply click _Finish_ to continue.
 
 ![Wizard Verify Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_06.png)
 
