@@ -54,7 +54,7 @@ You may be prompted with the _Android Gradle Plugin Update Recommended_ dialog, 
 ***
 Now that we have Android Studio completely setup we'll be able to launch the OrgTrac application. We'll start by clicking _Run selected configuration_ button in Android Studio.
 
-![Android Studio](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_12a.png)
+![Android Studio - Launch Emulator](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_12a.png)
 
 This will launch the **Select Deployment Target** dialog. This is where we will be able to choose an Emulator to run the application on. But first we will need to configure an Emulator to use. In order to start the process of creating an emulator click _Create New Virtual Device_.
 
@@ -96,6 +96,33 @@ Awesome!! Now you are ready to update OrgTrac for your own organization!
 
 ### Make Required Changes for Our Organization
 ***
+Now we are ready to make OrgTrac our own! We'll need to change several files in order to do this so we will start by opening all these files in Android Studio. The files we will be opening are _build.gradle (Module: app)_, _strings.xml_, _contentful.xml_, and _colors.xml_. Just double click each to open them in new tabs in Android Studio.
+
+![Android Studio - Select Files](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_12b.png)
+
+The first file we will need to change is the _build.gradle (Module: app)_ file. We need to change `applicationId`, this is the unique package name that the Google Play Store will use to distinguish the organization’s application from all the other applications in the store. This value must be changed and must be unique. Typically it's a reverse url, for example if OrgTrac had a website url hosted on CSUN it might be 'orgtrac.csun.edu' so the `applicationId` would be 'edu.csun.orgtrac' as it is for the OrgTrac application. This value and what it should be is more or less arbitrary, simply needing to be unique, but by convention follows this example.
+
+![build.gradle (Module: app)](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_13.png)
+
+The next file we will need to change is the _string.xml_ file. We need to change `app_name`, this is the name that the user will see under the icon once the application is installed. This is normally a short name consisting of 10 or less characters. The value for `app_name` can be as long as you want but should be kept short so the user can see it, if it's too long it will be cut off in the application tray.
+
+![string.xml](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_13.png)
+
+The last file we will need to change is the _contentful.xml_ file. We need to change `cf_cda_token` and `cf_space_id`, these are the values that the application uses to synchronize the data from the Contentful API with the application.
+
+![contentful.xml](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_14.png)
+
+In order to get these files we will need to go back to Contentful and click _API keys_ under _Settings_.
+
+![click A P I keys under settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_26.png)
+
+On the _APIs_ screen under the _Content delivery / preview tokens_ tab click _Example Key 1_
+
+![content delivery choices](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_27.png)
+
+We will use the values on the _Example Key 1_ screen to update the corresponding values in the _contentful.xml_ file in Android Studio.
+
+![content delivery choices](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_28.png)
 
 # TBD
 
