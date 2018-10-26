@@ -8,12 +8,53 @@ We will start with opening Android Studio and configuring it to work properly wi
 
 ![Import Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_01.png)
 
-# TBD
+From here Android Studio will begin the Setup Wizard Process, let's walk through it.
+
+On the **Welcome** screen we will simply click _Next_.
+
+![Wizard Welcome](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_02.png)
+
+On the **Install Type** screen we will choose just choose the _Standard_ installation and click _Next_.
+
+![Wizard Install Type](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_03.png)
+
+On the **Select UI Theme** screen simply pick the theme you like most, I prefer the _Darcula_, and click _Next_.
+
+![Wizard Select UI Theme](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_04.png)
+
+On the **Verify Settings** screen simply click _Finish_, it should look similar to this.
+
+![Wizard Verify Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_05.png)
+
+Clicking _Finish_ on the **Verify Settings** will begin to download all the libraries and components needed by Android Studio. When the process begins you'll see the **Downloading Components** screen, once this process finishes you will simply click _Finish_ to continue.
+
+![Wizard Verify Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_06.png)
+
+Now you are ready to use Android Studio and will be prompted with the **Welcome to Android Studio** screen. Here you will select the _Open an existing Android Studio project_ option, navigate to the folder you downloaded the project to using GitHub Desktop.
+
+![Welcome to Android Studio](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_07.png)
+
+Now you will land on the **Project Screen** in Android Studio, this will actually be the main screen you will use while within Android Studio. However, for the time being we still need to update the project in order to use Android Studio to Run and Update OrgTrac. We'll do this by clicking the _Install Build Tools 28.0.2 and sync project_ text to initiate installing the needed build tools. The portion with _28.0.2_ may change when OrgTrac is updated so don't worry if this version number does not match what you see. Additionally, you can hide the _What's New_ panel by clicking the hide panel button.
+
+![OrgTrac Project Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_08.png)
+
+When prompted with the **License Agreement** Screen you will need to click the _android-sdk-license_, _Accept_, then _Next_ to accept the agreement and continue.
+
+![License Agreement](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_09.png)
+
+Once the **Component Installer** completes you'll be able to click _Finish_ to continue.
+
+![Component Installation](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_10.png)
+
+You may be prompted with the _Android Gradle Plugin Update Recommended_ dialog, if so you'll want to update to the latest, just click _Update_ and Android Studio will make the appropriate adjustments.
+
+![Gradle Plugin Update](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_11.png)
 
 ### Run OrgTrac in Android Studio
 ***
+Now that we have Android Studio completely setup we'll be able to launch the OrgTrac application. We'll start by clicking _Run selected configuration_ button in Android Studio.
 
-# TBD
+![Android Studio](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_12a.png)
 
 ### Make Required Changes for Our Organization
 ***
