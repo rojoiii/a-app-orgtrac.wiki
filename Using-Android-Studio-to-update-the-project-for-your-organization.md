@@ -84,6 +84,16 @@ The last part of setting up the emulator is on the **Android Virtual Device (AVD
 
 ![Component Installation](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_23.png)
 
+Once we've completed this we'll be taken back to the **Select Deployment Target** where we will now be able to select _Pixel XL 2 API 28_ and click _OK_.
+
+![Select Deployment Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_24.png)
+
+This will cause the launch of the emulator. Once the emulator is fully loaded the OrgTrac application will be installed on it and launched automatically.
+
+![OrgTrac Application](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_25.png)
+
+Awesome!! Now you are ready to update OrgTrac for your own organization!
+
 ### Make Required Changes for Our Organization
 ***
 
