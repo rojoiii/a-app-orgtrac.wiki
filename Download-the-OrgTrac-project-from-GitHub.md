@@ -1,71 +1,25 @@
-We will be using Android Studio to run the OrgTrac application and the run your organization's application once we have updated all the appropriate configuration files. We will need to update a few things in order to convert the OrgTrac application into you own. The required updates we will need to do include updating the package name, application name, and Contentful keys. Optionally we can also update the application colors, error messaging, and application icon.
+We will need to download the OrgTrac project from GitHub using your GitHub account. We'll do this using the GitHub.com and the GitHub Desktop application.
 
-Before we get started we will first need to open Android Studio and configure it to run the OrgTrac application. Once we've done that and verified that we can run the OrgTrac application we will walk through the updates to make the project into our organization's application.
-
-### Open OrgTrac in Android Studio
-***
-We will start with opening Android Studio and configuring it to work properly with our project. Launch Android Studio from the location it was installed in. You will be prompted to complete installation. Simply choose the option that applies to you, likely _Do not import settings_ and click _OK_.
-
-![Import Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_01.png)
-
-From here Android Studio will begin the Setup Wizard Process, let's walk through it.
-
-On the **Welcome** screen we will simply click _Next_.
-
-![Wizard Welcome](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_02.png)
-
-On the **Install Type** screen we will choose just choose the _Standard_ installation and click _Next_.
-
-![Wizard Install Type](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_03.png)
-
-On the **Select UI Theme** screen simply pick the theme you like most, I prefer the _Darcula_, and click _Next_.
-
-![Wizard Select UI Theme](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_04.png)
-
-On the **Verify Settings** screen simply click _Finish_, it should look similar to this.
-
-![Wizard Verify Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_05.png)
-
-Clicking _Finish_ on the **Verify Settings** will begin to download all the libraries and components needed by Android Studio. When the process begins you'll see the **Downloading Components** screen, once this process finishes you will simply click _Finish_ to continue.
-
-![Wizard Verify Settings](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_06.png)
-
-Now you are ready to use Android Studio and will be prompted with the **Welcome to Android Studio** screen. Here you will select the _Open an existing Android Studio project_ option, navigate to the folder you downloaded the project to using GitHub Desktop.
-
-![Welcome to Android Studio](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_07.png)
-
-Now you will land on the **Project Screen** in Android Studio, this will actually be the main screen you will use while within Android Studio. However, for the time being we still need to update the project in order to use Android Studio to Run and Update OrgTrac. We'll do this by clicking the _Install Build Tools 28.0.2 and sync project_ text to initiate installing the needed build tools. The portion with _28.0.2_ may change when OrgTrac is updated so don't worry if this version number does not match what you see. Additionally, you can hide the _What's New_ panel by clicking the hide panel button.
-
-![OrgTrac Project Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_08.png)
-
-When prompted with the **License Agreement** Screen you will need to click the _android-sdk-license_, _Accept_, then _Next_ to accept the agreement and continue.
-
-![License Agreement](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_09.png)
-
-Once the **Component Installer** completes you'll be able to click _Finish_ to continue.
-
-![Component Installation](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_10.png)
-
-You may be prompted with the _Android Gradle Plugin Update Recommended_ dialog, if so you'll want to update to the latest, just click _Update_ and Android Studio will make the appropriate adjustments.
-
-![Gradle Plugin Update](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_11.png)
-
-### Run OrgTrac in Android Studio
+### Fork the OrgTrac Project
 ***
 
-# TBD
+We will want our own version of the OrgTrac repository that we can download and update. The way to accomplish this is by creating what is called a _fork_ of the repository. This effectively gives us a full copy of the OrgTrac GitHub project that we own and can freely update without effecting the original OrgTrac GitHub project. We will do this because once we make changes to OrgTrac for our own organization we will want to be able to save those changes so we don't have to repeat them in the future.
 
-### Make Required Changes for Our Organization
+Simply choose the _fork_ option at the upper right of any page while on the GitHub project, including at the top of this page. You may be prompted to select where to fork the project to if you have multiple GitHub accounts, if this occurs, be sure to choose the account we created.
+
+![fork project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-fork-sample.png)
+
+### Launch GitHub Desktop and Download Repository
 ***
 
-# TBD
+When you first open GitHub Desktop you will be presented with the **Welcome** screen. We will choose the _Sign into GitHub.com_ option and use the GitHub account we created.
 
-### Make Optional Changes for Our Organization
-***
+![Welcome Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-welcome-screen.png)
 
-# TBD
+Follow the prompts within the application until you are presented with the **Repositories** screen. Here we will choose the _Clone a Repository_ option.
 
-### Run Your Organization's Application in Android Studio!!
-***
+![Repository Screen](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-repositories-screen.png)
 
-# TBD
+Once you choose the _Clone a Repository_ option you will be able to choose the repository you forked into your account as seen in the **Clone a Repository** screen. Choose the _Local Path_ where you wish to download the project to and click _Clone_, this will download the entire project to the _Local Path_ you chose.
+
+![Clone Repository](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download-project-clone-a-repository-screen.png)
