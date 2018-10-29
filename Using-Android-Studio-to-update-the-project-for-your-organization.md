@@ -145,7 +145,23 @@ These values are shown in the application like the image below. Feel free to upd
 
 ![application error message](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_29.png)
 
+Every application has an application icon. We can create our own using the **Configure Image Asset** wizard. We will launch it by right clicking _res_, choosing _New_ then _Image Asset_.
+
+![Launch Image Asset Wizard](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_30.png)
+
+Once in the **Configure Image Asset** wizard go about creating your own application icon by modifying the values in the _Foreground Layer_, _Background Layer_, and _Legacy_ tabs. Once you like what you see click _Next_, on the following screen click _Finish_. When you run your application again from Android Studio using the **Select Deployment Target** dialog the new version of the application including the new application icon will be installed on the emulator you chose.
+
+![Launch Image Asset Wizard](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_31.png)
+
 ### Run Your Organization's Application in Android Studio!!
 ***
 
-# TBD
+Now that you have made all the changes required to make OrgTrac your own, and maybe some of the optional changes as well, we can now launch it! As we did with OrgTrac we will launch our application by clicking Run selected configuration button in Android Studio.
+
+![Android Studio - Launch Emulator](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_12a.png)
+
+We'll be taken to the **Select Deployment Target** where we will select _Pixel XL 2 API 28_ and click _OK_.
+
+![Select Deployment Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_24.png)
+
+Well look at that! Now you are actually running your application!
