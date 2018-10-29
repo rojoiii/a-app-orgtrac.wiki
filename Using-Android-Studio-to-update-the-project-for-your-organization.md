@@ -102,7 +102,11 @@ Now we are ready to make OrgTrac our own! We'll need to change several files in 
 
 The first file we will need to change is the _build.gradle (Module: app)_ file. We need to change `applicationId`, this is the unique package name that the Google Play Store will use to distinguish the organization’s application from all the other applications in the store. This value must be changed and must be unique. Typically it's a reverse url, for example if OrgTrac had a website url hosted on CSUN it might be 'orgtrac.csun.edu' so the `applicationId` would be 'edu.csun.orgtrac' as it is for the OrgTrac application. This value and what it should be is more or less arbitrary, simply needing to be unique, but by convention follows this example.
 
-![build.gradle (Module: app)](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_13.png)
+![build.gradle (Module: app)](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_13a.png)
+
+Once you update the <applicationId> an action bar with _Sync Now_ will appear. You need to click this to cause Android Studio to update the project accordingly for you organization's application. This process can take a little time so be patience and wait for Android Studio to complete the Sync process before continuing.
+
+![build.gradle (Module: app) Sync](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_13b.png)
 
 The next file we will need to change is the _string.xml_ file. We need to change `app_name`, this is the name that the user will see under the icon once the application is installed. This is normally a short name consisting of 10 or less characters. The value for `app_name` can be as long as you want but should be kept short so the user can see it, if it's too long it will be cut off in the application tray.
 
@@ -124,7 +128,7 @@ We will use the values on the _Example Key 1_ screen to update the corresponding
 
 ![content delivery choices](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_28.png)
 
-# TBD
+Now you are done. Believe it or not OrgTrac is now completely your own. If you want to make the optional changes just continue to the next step _**Make Optional Changes for Our Organization**_. If you really just want to see your organizations application work head to the _**Run Your Organization's Application in Android Studio!!**_ section below.
 
 ### Make Optional Changes for Our Organization
 ***
