@@ -110,11 +110,11 @@ Once you update the <applicationId> an action bar with _Sync Now_ will appear. Y
 
 The next file we will need to change is the _string.xml_ file. We need to change `app_name`, this is the name that the user will see under the icon once the application is installed. This is normally a short name consisting of 10 or less characters. The value for `app_name` can be as long as you want but should be kept short so the user can see it, if it's too long it will be cut off in the application tray.
 
-![string.xml](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_13.png)
+![string.xml](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_14a.png)
 
 The last file we will need to change is the _contentful.xml_ file. We need to change `cf_cda_token` and `cf_space_id`, these are the values that the application uses to synchronize the data from the Contentful API with the application.
 
-![contentful.xml](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_14.png)
+![contentful.xml](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as_15.png)
 
 In order to get these files we will need to go back to Contentful and click _API keys_ under _Settings_.
 
