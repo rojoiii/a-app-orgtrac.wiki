@@ -34,8 +34,8 @@ We are now at the final step, we will use the default values for _Destination Fo
 
 Android Studio will generate the signed application binary for you in the folder shown in _Destination Folder_ under the sub-folder release, the signed application binary will have the name `app-release.apk`, this is the file we will upload to the Google Play Store.
 
-![Signed application binary location](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/sig_build_08.png)
+![Signed application binary location](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/sig_build_07.png)
 
 Once Android Studio completes generating the signed application binary you may be able to launch directly to the folder containing the `.apk` file by clicking the _locate_ text on the **Generate Signed APK** notification if it is shown.
 
-![Generate Signed APK notification](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/sig_build_07.png) 
+![Generate Signed APK notification](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/sig_build_08.png) 
