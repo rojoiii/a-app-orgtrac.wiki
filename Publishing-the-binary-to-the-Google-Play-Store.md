@@ -2,7 +2,7 @@ We are finally at the last step, publishing the application to the Google Play S
 
 This is quite a long process and will take some time to complete but we will walk through each step. Now, let's get to it!
 
-### Pulblishing in the Google Play Store
+### Publishing in the Google Play Store
 ***
 When we log into the Google Play Console for the first time we'll land on the default Dashboard landing page. To get the process started we will click _PUBLISH AN ANDROID APP ON GOOGLE PLAY_.
 
