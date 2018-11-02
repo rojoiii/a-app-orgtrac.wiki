@@ -58,10 +58,6 @@ Once the APK has been uploaded you will see an entry for it under the _Android A
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_15.png)
 
-Once you have saved these settings you'll be able to see a summary of them by clicking _REVIEW_.
-
-![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_16.png)
-
 Now we will need to navigate to the **Content rating** section. Remember we can access this and other sections through the sidebar by clicking the 'hamburger' menu button in the top right. We will begin the **Content rating** questionnaire by clicking _CONTINUE_.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_19.png)
@@ -82,4 +78,40 @@ Once the rating is calculated you will be shown a content rating summary based o
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_23.png)
 
-Now we will need to navigate to the **Pricing & distribution** section.
+Now we will need to navigate to the **Pricing & distribution** section. We will start by selecting the countries you want your application available in under the _Countries_ section, I would suggest clicking only the country you are in unless there is an obvious need to select additional countries. Once you select the countries you want your application available in go ahead and click _HIDE COUNTRIES_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_26.png)
+
+Next you will need to select 'Yes' or 'No' accordingly for _Primarily Child-Directed_, just be sure to pick the option that applies best. Under _Contains ads_ select 'No, it has no ads' since the OrgTrac codebase specifically excluded all ad features.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_27.png)
+
+We will ignore the _Device Categories_ and _User programs_ sections. You may have to check _Content guidelines_ and _US Exportlaws_ in the _Consent_ section. Once done click _SAVE DRAFT_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_29.png)
+
+Now we will need to navigate back to the **App releases** section. Once here we'll click _EDIT RELEASE_, this will allow us to complete the release now that we've completed all the required information.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_32.png)
+
+On the next screen scroll down to the bottom and click _REVIEW_, you'll be able to see a summary of the release.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_33.png)
+
+The next screen is the **Confirm rollout to production 0.0.1** screen. This is the final step before the application will be made available on the Google Play Store. Typically the application will roll out in phases, meaning it will become available over time across the countries you selected earlier. Rollouts also do not happen immediately so it may take time before your application is available to everyone. To start the rollout process click the _START ROLLOUT TO PRODUCTION_ button and you application will begin to go live!
+
+`NOTE:` You may have seen a notice on several screens stating that your payment is still processing with wording that starts similarly to "Your payment is under process...". If this message is still showing for you you may need to wait for your payment to complete processing before you can click _START ROLLOUT TO PRODUCTION_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_34.png)
+
+You will get one final confirmation dialog asking if you wish to make the application available to all users on the Play Store. Of course you do! Click _CONFIRM_!
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_35.png)
+
+Holy Molly! Can you believe it? You now have an application going live in the Google Play Store! **CONGRATS!** You will now be able to see the application **Dashboard** where you'll be able to see a lot of interesting information about your application including installs/uninstalls, ratings, crashes, and a bunch more.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_36.png)
+
+**Now you can update your application data in Contentful and see all the changes in the application that is now available in the Google Play store**
+
+**Just go back to the _Creating and Updating your own data_ section of the [Working with Contentful and importing the Sample Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Working-with-Contentful-and-importing-the-Sample-Data) article to remember how to make the application your own!**
