@@ -110,7 +110,7 @@ You will get one final confirmation dialog asking if you wish to make the applic
 
 Holy Molly! Can you believe it? You now have an application going live in the Google Play Store! **CONGRATS!** You will now be able to see the application **Dashboard** where you'll be able to see a lot of interesting information about your application including installs/uninstalls, ratings, crashes, and a bunch more.
 
-![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_36.png)
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_37.png)
 
 **Now you can update your application data in Contentful and see all the changes in the application that is now available in the Google Play store**
 
