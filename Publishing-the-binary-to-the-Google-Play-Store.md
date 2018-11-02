@@ -76,10 +76,10 @@ Once you answered all the required questions for the category you chose you will
 
 The last step for Content Rating is to calculate the rating. Once you have saved your questionnaire and are confident in the way you have answered all the questions simply click _CALCULATE RATING_ at the bottom of the page.
 
-![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_22.png
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_22.png)
 
 Once the rating is calculated you will be shown a content rating summary based on the category you chose and how you answered the questions. The screen will appear similar to the one below. If you seen something that doesn't appear to be correct you can click _GO BACK_ to adjust your choices and answers. Assuming everything is as you would expect click _APPLY RATING_ to save this rating to your store listing.
 
-![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_23.png
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_23.png)
 
 Now we will need to navigate to the **Pricing & distribution** section.
