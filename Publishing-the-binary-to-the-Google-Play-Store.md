@@ -37,3 +37,49 @@ We will now navigate to the **App releases** section. We will want to click the 
 Now you will be on the **App releases** section of the Google Play Console. Here we will click _Manage_ under the _Production_ sub-section.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_10.png)
+
+On the next screen we will click _CREATE RELEASE_ to launch the process of defining our application release.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_11.png)
+
+On the next screen we will begin defining our application release. The first thing we will do is click _OPT-OUT_ for the _App Signing by Google Play_. This is a feature will not be making use of at the moment for this project.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_12.png)
+
+You will be prompted with the **Opting out of Google Play App Signing** dialog, simply click _CONFIRM_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_13.png)
+
+It's now time to upload the signed application binary we generated earlier, we will do this by clicking _Browse Files_ under the _Android App Bundles and APKs to add_. Navigate to, and select, the signed application binary you generated, the file location should look like this: `[Project Directory]/app/release/app-release.apk`
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_14.png)
+
+Once the APK has been uploaded you will see an entry for it under the _Android App Bundles and APKs to add_ and default values will be added for the _Release name_ and _What's new in this release?_ sections. Leave the _Release name_ value as is and you can update the _What's new in this release?_ value if you would like to. Then click _SAVE_
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_15.png)
+
+Once you have saved these settings you'll be able to see a summary of them by clicking _REVIEW_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_16.png)
+
+Now we will need to navigate to the **Content rating** section. Remember we can access this and other sections through the sidebar by clicking the 'hamburger' menu button in the top right. We will begin the **Content rating** questionnaire by clicking _CONTINUE_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_19.png)
+
+Now you will be walked through the process of rating your organizations application. Since each organization and the content its application will have varies I will not walk through these options. Instead you will need to enter the email you wish to use then read the available options, choose the one that best fits your organization, and proceed to answer the questions accordingly.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_20.png)
+
+Once you answered all the required questions for the category you chose you will need to save the questionnaire by clicking _SAVE QUESTIONNAIRE_ at the bottom of the page.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_21.png)
+
+The last step for Content Rating is to calculate the rating. Once you have saved your questionnaire and are confident in the way you have answered all the questions simply click _CALCULATE RATING_ at the bottom of the page.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_22.png
+
+Once the rating is calculated you will be shown a content rating summary based on the category you chose and how you answered the questions. The screen will appear similar to the one below. If you seen something that doesn't appear to be correct you can click _GO BACK_ to adjust your choices and answers. Assuming everything is as you would expect click _APPLY RATING_ to save this rating to your store listing.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/publish/publish_23.png
+
+Now we will need to navigate to the **Pricing & distribution** section.
