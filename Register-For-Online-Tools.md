@@ -23,12 +23,12 @@ Contentful is a content management system (CMS) and is headless meaning that it 
 
 In order to setup an account for Contentful simply go [here](https://www.contentful.com/sign-up/) and follow the directions to create an account. On the initial screen enter in the information you with to use for your organization and choose _Android_ as your development platform.
 
-![Contentful Signup](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-signup-1.png)
+![Contentful Signup](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_signup/contentful-signup-1.png)
 
 On the next screen you you will be prompted to select "How do you usually work with content?", choose _Explore content modeling_.
 
-![how do you use your content](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-signup-2.png)
+![how do you use your content](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_signup/contentful-signup-2.png)
 
 The last screen you'll be shown confirms that your example project is being prepared. You do not need to complete anything else at this time but feel free to _Explore the example project_ if you wish to do so. This project, or space, is an example Contentful makes available and will NOT be used for OrgTrac or your organization.
 
-![preparing example project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful-signup-3.png)
+![preparing example project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_signup/contentful-signup-3.png)
