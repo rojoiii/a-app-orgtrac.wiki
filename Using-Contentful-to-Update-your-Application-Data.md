@@ -1,21 +1,15 @@
 ## The Main Components of your Contentful Data
 
 There are several key pieces of Contentful...
-* Loading Page
-* Landing Page
-* Main Page
-* Elements
-  - Image
-  - Link
-  - Text
-  - YouTube Video
-* Templates
-  - Article
-  - Contact Info
-  - Location
-  - Profile
-  - Web
+* Assets
+* Pages - Loading, Landing, Main
+* Elements - Image, Link, Text, YouTube Video
+* Templates - Article, Contact Info, Location, Profile, Web
 * Reference Link
+
+### Assets
+***
+TBD
 
 ### The Loading Page
 ***
