@@ -12,6 +12,8 @@
 
 [Using Android Studio to update the project for your organization](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Android-Studio-to-update-the-project-for-your-organization)
 
+[Using Contentful to Update your Application Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Contentful-to-Update-your-Application-Data)
+
 [Generating the Signature Certificate and Application Binary](https://github.com/rojoiii/a-app-orgtrac/wiki/Generating-the-Signature-Certificate-and-Application-Binary)
 
 [Publishing the binary to the Google Play Store](https://github.com/rojoiii/a-app-orgtrac/wiki/Publishing-the-binary-to-the-Google-Play-Store)
