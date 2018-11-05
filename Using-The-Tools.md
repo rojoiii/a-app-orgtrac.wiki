@@ -6,6 +6,8 @@ The core of this project is to take OrgTrac from the sample data it provides to 
 
 * Using Android Studio to update the project for your organization - [here](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Android-Studio-to-update-the-project-for-your-organization)
 
+* Using Contentful to Update Your Application Data - [here](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Contentful-to-Update-Your-Application-Data)
+
 * Generating the Signature Certificate and Application Binary - [here](https://github.com/rojoiii/a-app-orgtrac/wiki/Generating-the-Signature-Certificate-and-Application-Binary)
 
 * Publishing the binary to the Google Play Store - [here](https://github.com/rojoiii/a-app-orgtrac/wiki/Publishing-the-binary-to-the-Google-Play-Store)
