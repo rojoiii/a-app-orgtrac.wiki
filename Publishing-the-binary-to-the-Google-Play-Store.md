@@ -114,4 +114,4 @@ Holy Molly! Can you believe it? You now have an application going live in the Go
 
 **Now you can update your application data in Contentful and see all the changes in the application that is now available in the Google Play store**
 
-**Just go back to the _Creating and Updating your own data_ section of the [Working with Contentful and importing the Sample Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Working-with-Contentful-and-importing-the-Sample-Data) article to remember how to make the application your own!**
+**Just go back to the [Using Contentful to Update your Application Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Contentful-to-Update-your-Application-Data) article to remember how to make the application your own!**
