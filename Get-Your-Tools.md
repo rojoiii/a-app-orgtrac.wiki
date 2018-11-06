@@ -19,3 +19,4 @@ Android Studio is the de-facto Integrated Developer Environment (IDE) used for d
 
 In order to install Android Studio simply go [here](https://developer.android.com/studio/install) and follow the directions to install the application.
 
+[**NEXT STEP:** Register For Online Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Register-For-Online-Tools)
