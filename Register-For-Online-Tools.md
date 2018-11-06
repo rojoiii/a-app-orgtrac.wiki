@@ -32,3 +32,5 @@ On the next screen you you will be prompted to select "How do you usually work w
 The last screen you'll be shown confirms that your example project is being prepared. You do not need to complete anything else at this time but feel free to _Explore the example project_ if you wish to do so. This project, or space, is an example Contentful makes available and will NOT be used for OrgTrac or your organization.
 
 ![preparing example project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_signup/contentful-signup-3.png)
+
+[**NEXT STEP:** Using The Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-The-Tools)
