@@ -39,3 +39,5 @@ Android Studio will generate the signed application binary for you in the folder
 Once Android Studio completes generating the signed application binary you may be able to launch directly to the folder containing the `.apk` file by clicking the _locate_ text on the **Generate Signed APK** notification if it is shown.
 
 ![Generate Signed APK notification](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/sig_build/sig_build_08.png)
+
+[**NEXT STEP:** Publishing the binary to the Google Play Store](https://github.com/rojoiii/a-app-orgtrac/wiki/Publishing-the-binary-to-the-Google-Play-Store)
