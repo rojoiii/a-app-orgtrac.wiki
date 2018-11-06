@@ -38,3 +38,5 @@ TBD
 ### Bringing the Pieces Together
 ***
 TBD
+
+[**NEXT STEP:** Generating the Signature Certificate and Application Binary](https://github.com/rojoiii/a-app-orgtrac/wiki/Generating-the-Signature-Certificate-and-Application-Binary)
