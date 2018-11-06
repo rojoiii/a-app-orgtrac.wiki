@@ -23,3 +23,5 @@ Follow the prompts within the application until you are presented with the **Rep
 Once you choose the _Clone a Repository_ option you will be able to choose the repository you forked into your account as seen in the **Clone a Repository** screen. Choose the _Local Path_ where you wish to download the project to and click _Clone_, this will download the entire project to the _Local Path_ you chose.
 
 ![Clone Repository](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/download_project/download-project-clone-a-repository-screen.png)
+
+[**NEXT STEP:** Working with Contentful and importing the Sample Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Working-with-Contentful-and-importing-the-Sample-Data)
