@@ -165,3 +165,5 @@ We'll be taken to the **Select Deployment Target** where we will select _Pixel X
 ![Select Deployment Target](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/using_as/using_as_24.png)
 
 Well look at that! Now you are actually running your application!
+
+[**NEXT STEP:** Using Contentful to Update your Application Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Contentful-to-Update-your-Application-Data)
