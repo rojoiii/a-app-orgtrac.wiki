@@ -7,8 +7,8 @@ All throughout society mobile devices are now ubiquitous and organizations, busi
 
 We will accomplish this is Three Major Steps:
 
-* [Get Your Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Get-Your-Tools)
+* [**STEP 1:** Get Your Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Get-Your-Tools)
 
-* [Register For Online Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Register-For-Online-Tools)
+* [**STEP 2:** Register For Online Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Register-For-Online-Tools)
 
-* [Using The Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-The-Tools)
+* [**STEP 3:** Using The Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-The-Tools)
