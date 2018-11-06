@@ -60,4 +60,4 @@ Simply enter you _Space ID_ and _API Token_ you saved earlier, select _Models & 
 
 Once this is complete you will have the OrgTrac data imported into your organization's Contentful space. Go ahead and move on to updating the project in Android Studio.
 
-[**NEXT STEP:** Using Contentful to Update your Application Data](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Contentful-to-Update-your-Application-Data)
+[**NEXT STEP:** Using Android Studio to update the project for your organization](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-Android-Studio-to-update-the-project-for-your-organization)
