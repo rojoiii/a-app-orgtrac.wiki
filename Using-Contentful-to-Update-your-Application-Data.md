@@ -35,7 +35,9 @@ Below is how the content named `Page - Landing` looks in Contentful, this is how
 
 ### The Main Page
 ***
-TBD
+Main Pages define all screens in the application that are not the Loading or Landing screens and are access through the Landing Page. There is no limit to how many Main Pages you can have but ideally you will have 3-10 pages that way you have enough pages to display information about your organization without providing too many pages which might overwhelm the user. Main Pages are simply a collection of Elements and Templates that will be displayed in the application.
+
+Below is how the content named `Page - Main - All Content` looks in Contentful with the associated screen in the Android application. This is how a Main Page will look when creating or modifying one. We will walk through the process of creating and editing main Pages in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_page_main.png)
 
