@@ -91,22 +91,27 @@ Below is an example of the Reference Link showing how it looks in Contentful. Th
 
 ### Bringing the Pieces Together
 ***
-Adding Assets
+**Adding Assets**
+In order to add assets to Contentful simply navigate to the _Media_ tab and click _Add asset_. You'll be able to add assets this way choosing the _Single asset_ or _Multiple assets_ options, _Single asset_ is shown. I recommend using PNG images but JPEG images will also work.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_add_asset.png)
 
-Editing Loading Page Assets
+Once you have chosen _Single asset_ you will see the form as shown previously in the **Assets** section. Fill in the fields and select the image you wish to upload. Once you are done click the _Publish_ button on the right under the STATUS heading. Now this asset will be available for use on the Loading Page, Image Element, and Profile Template.
 
-Editing Landing Page Assets
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_add_asset_publish.png)
 
-Adding Elements and Templates
+**Editing Loading Page Assets**
+
+**Editing Landing Page Assets**
+
+**Adding Elements and Templates**
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_add_content.png)
 
-Making Elements and Templates Reference Links
+**Making Element and Template Reference Links**
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_reference.png)
 
-Making Main Pages Using Your Element and Template Reference Links
+**Making Main Pages Using Your Element and Template Reference Links**
 
 [**NEXT STEP:** Generating the Signature Certificate and Application Binary](https://github.com/rojoiii/a-app-orgtrac/wiki/Generating-the-Signature-Certificate-and-Application-Binary)
