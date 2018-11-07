@@ -43,47 +43,51 @@ Below is how the content named `Page - Main - All Content` looks in Contentful w
 
 ### The Elements
 ***
-TBD
+Below is an example of the Image Element showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Image Element. Creating and modifying this and all elements is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_element_image.png)
 
-TBD
+Below is an example of the Link Element showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Link Element. Creating and modifying this and all elements is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_element_link.png)
 
-TBD
+Below is an example of the Text Element showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Text Element. Creating and modifying this and all elements is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_element_text.png)
 
-TBD
+Below is an example of the YouTube Element showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the YouTube Element. Creating and modifying this and all elements is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_element_youtube.png)
 
 ### The Templates
 ***
-TBD
+Below is an example of the Article Template showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Article Template. Creating and modifying this and all templates is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_template_article.png)
 
-TBD
+Below is an example of the Contact Info Template showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Contact Info Template. Creating and modifying this and all templates is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_template_contact.png)
 
-TBD
+Below is an example of the Location Template showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Location Template. Creating and modifying this and all templates is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_template_location.png)
 
-TBD
+Below is an example of the Profile Template showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Profile Template. Creating and modifying this and all templates is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_template_profile.png)
 
-TBD
+Below is an example of the Web Template showing how it looks in Contentful and in the Android application. This is what you will see we creating or modifying the Web Template. Creating and modifying this and all templates is done the same way. We will walk through this process in the _Bringing the Pieces Together_ section below.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_template_web.png)
 
 ### The Reference Link
 ***
-TBD
+The Reference Link is used in Contentful to link Elements and Templates to the Main Page we want to show them in. For each Element and Template we create we will also need to create a Reference Link. Each Main Page is a list of Reference Links that correspond to the content we want displayed on it.
+
+Below is an example of the Reference Link showing how it looks in Contentful. This is what you will see when creating or modifying a Reference Link. We will walk through this process in the _Bringing the Pieces Together_ section below.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_reference.png)
 
 ### Bringing the Pieces Together
 ***
