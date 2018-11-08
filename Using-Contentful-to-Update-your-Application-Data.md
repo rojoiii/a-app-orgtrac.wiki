@@ -122,7 +122,9 @@ Creating new Elements and Templates is just like editing them except instead of 
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_add_content.png)
 
-Since you will need to create a Reference Link for each Element and Template you create in order to use it in a Main Page and show it in the application it is best that we create the Reference Link for each one as we create them.
+Since you will need to create a Reference Link for each Element and Template you create in order to use it in a Main Page and show it in the application it is best that we create the Reference Link for each one as we create them. To begin this process save (or Copy for later pasting) the _SLUG_ value at the bottom of the content you are creating. This value is defined for all content in Contentful. Once you have saved or copied this value continue to the next section _Adding Reference Links_.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_content_slug.png)
 
 **Adding Reference Links**
 
