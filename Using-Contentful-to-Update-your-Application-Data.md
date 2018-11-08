@@ -100,15 +100,31 @@ Once you have chosen _Single asset_ you will see the form as shown previously in
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_add_asset_publish.png)
 
-**Editing Loading Page Assets**
+**Editing Loading and Landing Page**
+In order to edit the Loading and Landing page we will need to open the one we wish to edit within the _Content_ tab. You can filter the list to the content you wish to edit by selecting that content type next to the search bar, this applies to all pages, elements, templates and Reference links.
 
-**Editing Landing Page Assets**
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_content_tab.png)
 
-**Adding Elements and Templates**
+You can also filter the list to the content you wish to edit by selecting that type in the sidebar, this also applies to all pages, elements, templates and Reference links.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_content_sidebar.png)
+
+Once you see the page you wish to edit simply click it to launch into editing it. When editing all content in the future you will follow these same steps, going to the _Content_ tab, narrowing the items shown if necessary, and clicking them to go into edit mode.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_content_select.png)
+
+Edit the values you wish to modify then click the _Publish_ button on the right under the STATUS heading to save your updates, changes must be published in order to see them in your application. Sometimes you will make changes and not see them in the application. This usually happens with your changes are saved but not published. Simply navigate back the the content you were changing (if you left) and make sure the changes are published. The status might list _DRAFT_ or _UNPUBLISHED_ if this occurs.
+
+**Adding/Editing Elements and Templates**
+In order to edit an existing Element or Template follow the same steps we did when editing the Loading and Landing pages. In short, navigate to the _Content_ tab and filter to the content you wish to edit.
+
+Creating new Elements and Templates is just like editing them except instead of selecting the content you wish to edit you will elect to create a new one. To do this navigate to the _Content_ tab and click _Add entry_. You'll be able to choose the specific content you wish to create which will launch you into editing the content.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_add_content.png)
 
-**Making Element and Template Reference Links**
+Since you will need to create a Reference Link for each Element and Template you create in order to use it in a Main Page and show it in the application it is best that we create the Reference Link for each one as we create them.
+
+**Adding Reference Links**
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_reference.png)
 
