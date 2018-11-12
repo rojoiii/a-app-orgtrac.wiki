@@ -113,6 +113,8 @@ Once you see the page you wish to edit simply click it to launch into editing it
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_content_select.png)
 
+When editing the **Landing Page** you will be able to select or de-select the Main Pages associated with it. This is the list of the Main Pages the application will have available and is defined as _Pages_. Each one of these pages will correspond to a button on the application landing page that you can click to see the Main Page associated with it. You can select any, and as many, Main Pages as you want to to show and be visible in the application. Select all the main pages you want to show and rearrange their order if you wish to do so. The process of creating and modifying Main Pages is discussed later.
+
 Edit the values you wish to modify then click the _Publish_ button on the right under the STATUS heading to save your updates, changes must be published in order to see them in your application. Sometimes you will make changes and not see them in the application. This usually happens with your changes are saved but not published. Simply navigate back the the content you were changing (if you left) and make sure the changes are published. The status might list _DRAFT_ or _UNPUBLISHED_ if this occurs.
 
 **Adding/Editing Elements and Templates**
@@ -127,9 +129,21 @@ Since you will need to create a Reference Link for each Element and Template you
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/contentful_screenshots/contentful_screen_content_slug.png)
 
 **Adding Reference Links**
+Now that we have created our Element or Template we will use the _SLUG_ from that piece of content to create a Reference Link that we can use in building the Main Pages that drive our application.
+
+The process is just like creating any other content piece, will create a new one by navigating to the _Content_ tab, click _Add entry_, then choose _Link - Reference_. Give the Reference Link a descriptive _Name_, select the appropriate type of content you are linking to for _Linked Type_ and paste the _SLUG_ value you copied from the content you created into _Linked Slug_. Once done click the _Publish_ button on the right under the STATUS heading to save the Reference Link, it's now ready to be used in building Main Pages.
 
 ![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_reference.png)
 
 **Making Main Pages Using Your Element and Template Reference Links**
+Once you have created all the content (Elements and Templates) you want to display and their Reference Links the last thing to go through is the process of editing and creating the Main Pages that will use them. In order to edit an existing Main Page follow the same steps we did when editing the Loading Page, Landing pages, elements, and templates. In short, navigate to the _Content_ tab and filter to the content you wish to edit.
+
+Creating new Main Page is just like editing them except instead of selecting the content you wish to edit you will elect to create a new one. To do this navigate to the _Content_ tab and click _Add entry_. You'll be able to choose _Page - Main_ which will launch you into editing the page.
+
+Under _Name_ define a descriptive name that uniquely identifies this page and the content you will be adding to it, the _Name_ field is only shown in Contentful so it can be as short or as long as you wish. Keeping it long/descriptive will help you to identify this page compared to others later one. The _Title_ field will be shown in the application on the button in the Landing Page and on the screen toolbar when you select to view this page in the application. _Title_ should be short and sweet while being intuitive to the user.
+
+Last is the _Content_. This is the list of all the content you want to show on the screen for this page, the available choices are the Reference Links you created for each element and template. Select all the content you want to show and rearrange their order if you wish to do so. Once done click the _Publish_ button on the right under the STATUS heading to save the Main Page, it's now ready to be used in Landing Page.
+
+![TBD](https://github.com/rojoiii/a-app-orgtrac/blob/develop/images/updating_content/content_page_main.png)
 
 [**NEXT STEP:** Generating the Signature Certificate and Application Binary](https://github.com/rojoiii/a-app-orgtrac/wiki/Generating-the-Signature-Certificate-and-Application-Binary)
