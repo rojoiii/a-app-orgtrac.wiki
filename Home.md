@@ -12,3 +12,10 @@ We will accomplish this is Three Major Steps:
 * [**STEP 2:** Register For Online Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Register-For-Online-Tools)
 
 * [**STEP 3:** Using The Tools](https://github.com/rojoiii/a-app-orgtrac/wiki/Using-The-Tools)
+
+
+### Application Screenshots
+***
+Landing Screen            |  Detail Screen
+:-------------------------:|:-------------------------:
+![fork project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/orgtrac_screen_landing.webp)  |  ![fork project](https://github.com/rojoiii/a-app-orgtrac/blob/develop/orgtrac_screen_detail.webp)
